@@ -1,0 +1,17 @@
+{
+    "order": [
+        1,
+        1,
+        0
+    ],
+    "seasonal_order": [
+        0,
+        0,
+        1,
+        12
+    ],
+    "seasonal_period": 12,
+    "data_cutoff": "2025-12-31",
+    "validation_selected_model": "SARIMA",
+    "best_testing_model": "Seasonal Naive"
+}
